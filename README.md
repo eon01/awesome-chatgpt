@@ -285,13 +285,13 @@ A curated list of awesome ChatGPT resources, libraries, SDKs, APIs, and more.
 - [ChatGPT Widescreen Mode](https://chatgptwidescreen.com) 🖥️ Add Widescreen + Fullscreen modes to ChatGPT for enhanced viewing
 - [ChatGPT Infinity](https://chatgptinfinity.com) ∞ Generate endless answers from all-knowing ChatGPT (in any language!)
 - [Meeper](https://github.com/pas1ko/meeper) - Transcriptions, summary and more using ChatGPT and Whisper for meetings and any browser tab.
-- [Off Grid AI browser extension](https://chromewebstore.google.com/detail/off-grid-ai/mohdjadebdkpineabaglhbeepcehahkd): Chat with and summarize web pages and run browser tasks using local models in the Off Grid AI Desktop app, instead of a cloud chatbot. Closed source; needs Off Grid AI Desktop Pro (paid).
+- [Off Grid AI browser extension](https://chromewebstore.google.com/detail/off-grid-ai/mohdjadebdkpineabaglhbeepcehahkd): Chat with and summarize web pages and run browser tasks using local models in the Off Grid AI Desktop app, instead of a cloud chatbot. Open source ([AGPL-3.0](https://github.com/off-grid-ai/browser-extension)); needs Off Grid AI Desktop Pro (paid).
 
 ### Firefox
 
 - [chat-gpt-google-extension](https://github.com/wong2/chat-gpt-google-extension): A browser extension to display ChatGPT response alongside search engine results.
 - [ChatGPT for Google](https://github.com/wong2/chatgpt-google-extension): A browser extension that enhance search engines with ChatGPT
-- [Off Grid AI browser extension](https://addons.mozilla.org/en-US/firefox/addon/off-grid-ai/): Chat with and summarize web pages and run browser tasks using local models in the Off Grid AI Desktop app, instead of a cloud chatbot. Closed source; needs Off Grid AI Desktop Pro (paid).
+- [Off Grid AI browser extension](https://addons.mozilla.org/en-US/firefox/addon/off-grid-ai/): Chat with and summarize web pages and run browser tasks using local models in the Off Grid AI Desktop app, instead of a cloud chatbot. Open source ([AGPL-3.0](https://github.com/off-grid-ai/browser-extension)); needs Off Grid AI Desktop Pro (paid).
 
 ## Greasemonkey Userscripts
 
