@@ -219,6 +219,7 @@ A curated list of awesome ChatGPT resources, libraries, SDKs, APIs, and more.
 - 🇨🇳 [ChatGPT-wechat-bot](https://github.com/AutumnWhj/ChatGPT-wechat-bot): ChatGPT for wechat
 - [AI Legion](https://github.com/eumemic/ai-legion): An LLM-powered autonomous agent platform
 - [Horizon AI Template](https://github.com/horizon-ui/chatgpt-ai-template): Trendiest Open-Source ChatGPT AI Template & Starter Kit for React & NextJS
+- [AI Cloud Status Monitor MCP](https://github.com/theluckystrike/ai-cloud-status-monitor-mcp): Open-source, zero-key TypeScript MCP server for checking live operational status and incident feeds across OpenAI and other AI cloud providers.
 
 ### Kotlin
 
