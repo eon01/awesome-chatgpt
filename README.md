@@ -142,6 +142,7 @@ A curated list of awesome ChatGPT resources, libraries, SDKs, APIs, and more.
 - [ChatGPT app](https://chat.openai.com/)
 - [ChatGPT overview](https://openai.com/blog/chatgpt/)
 - [ChatGTP Discord](https://discord.com/invite/openai)
+- [SpecStream](https://specstream.ai): Live web data engine with cited web search, page extraction, structured datasets, and MCP support for teams and AI agents.
 
 ## Developer Libraries, SDKs, and APIs
 
