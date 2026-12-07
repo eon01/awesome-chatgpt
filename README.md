@@ -310,6 +310,7 @@ A curated list of awesome ChatGPT resources, libraries, SDKs, APIs, and more.
 ### Terminal
 
 - [ai-cli](https://github.com/abhagsain/ai-cli): Get answers for CLI commands from GPT3 right from your terminal
+- [chatgpt-export-to-markdown](https://github.com/artyomshimanski/chatgpt-export-to-markdown): Convert your ChatGPT data export (conversations.json) into one Markdown file per chat with YAML front matter. Node 20+, no dependencies, run with npx.
 - [CommitAssist](https://github.com/dejorrit/commit-assist): Auto generate commit messages using ChatGPT
 - [terminalGPT](https://github.com/jucasoliveira/terminalGPT): ChatGPT on your terminal.
 
