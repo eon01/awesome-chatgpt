@@ -200,6 +200,7 @@ A curated list of awesome ChatGPT resources, libraries, SDKs, APIs, and more.
 - 🇨🇳 [wechatgpt](https://github.com/houko/wechatgpt): wechat chatgpt bot
 - 🇨🇳 [chatgpt-dingtalk](https://github.com/eryajf/chatgpt-dingtalk): Add ChatGPT robot to DingTalk group chat
 - [DoctorGPT](https://github.com/ingyamilmolinar/doctorgpt]): DoctorGPT brings GPT into production for error diagnosing
+- [ai-panel](https://github.com/ai-dashboad/ai-panel): Self-hosted MIT-licensed Go (Kratos) and React AI API gateway and token relay with OpenAI/Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing.
 
 ### Rust
 
