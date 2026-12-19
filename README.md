@@ -285,6 +285,7 @@ A curated list of awesome ChatGPT resources, libraries, SDKs, APIs, and more.
 - [ChatGPT Widescreen Mode](https://chatgptwidescreen.com) 🖥️ Add Widescreen + Fullscreen modes to ChatGPT for enhanced viewing
 - [ChatGPT Infinity](https://chatgptinfinity.com) ∞ Generate endless answers from all-knowing ChatGPT (in any language!)
 - [Meeper](https://github.com/pas1ko/meeper) - Transcriptions, summary and more using ChatGPT and Whisper for meetings and any browser tab.
+- [CleanTranscript](https://cleantranscript.com/youtube-transcript-for-chatgpt) - Free no-login YouTube transcript extractor with zero-host-permission Chrome/Edge/Firefox extensions (`activeTab` only) that strip timestamps for ChatGPT/Claude and export Obsidian Markdown, backed by a [MIT CLI](https://github.com/zhaolinnan12/youtube-transcript-toolkit) and [Remote MCP](https://cleantranscript.com/mcp).
 
 ### Firefox
 
