@@ -373,6 +373,7 @@ A curated list of awesome ChatGPT resources, libraries, SDKs, APIs, and more.
 ### Prompts
 
 - [awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts): A curated list of ChatGPT prompts
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com): Open-source CC BY 4.0 clinical & nutrition prompt pack, 5 installable SKILL.md skills, zero-auth Remote MCP (https://healthvietnam.com/mcp), 16 free WHO Asia-Pacific calculators, and 15-language health directory
 
 ### DuckDuckGo
 
