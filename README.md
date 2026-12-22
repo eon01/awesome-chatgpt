@@ -219,6 +219,7 @@ A curated list of awesome ChatGPT resources, libraries, SDKs, APIs, and more.
 - 🇨🇳 [ChatGPT-wechat-bot](https://github.com/AutumnWhj/ChatGPT-wechat-bot): ChatGPT for wechat
 - [AI Legion](https://github.com/eumemic/ai-legion): An LLM-powered autonomous agent platform
 - [Horizon AI Template](https://github.com/horizon-ui/chatgpt-ai-template): Trendiest Open-Source ChatGPT AI Template & Starter Kit for React & NextJS
+- [Veselo AI](https://veselo.ai): Unified OpenAI-compatible AI API gateway ([model catalog](https://veselo.ai/models)) with TypeScript SDK (`@veselo/client` on JSR), npm CLI (`npx veselo-ai`), remote MCP server (`https://veselo.ai/mcp`), and official Go, Rust, and PHP SDKs ([docs](https://github.com/KOLAYDER69/veselo-ai)).
 
 ### Kotlin
 
