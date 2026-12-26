@@ -420,6 +420,7 @@ A curated list of awesome ChatGPT resources, libraries, SDKs, APIs, and more.
 - [ChatGPT for Mac](https://github.com/vincelwt/chatgpt-mac): ChatGPT for Mac, living in your menubar.
 - [ChatGPT Desktop Application (Mac, Windows and Linux)](https://github.com/lencx/ChatGPT): ChatGPT Desktop Application (Mac, Windows and Linux)
 - [ChatGPT](https://github.com/HemulGM/ChatGPT): ChatGPT Desktop Application (Windows, Mac, iOS, Android and Linux)
+- [Alook](https://alook.ai/chatgpt-group-chat): Open-source (Apache-2.0) multiplayer team chat desktop, web, and mobile app ($0/seat) that connects local Codex, Claude Code, and OpenCode agents into shared channels ([GitHub](https://github.com/alookai/alook)).
 
 ## Twitter Bots
 
